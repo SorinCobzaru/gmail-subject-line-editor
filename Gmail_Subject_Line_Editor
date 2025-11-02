@@ -1,0 +1,7 @@
+echo "# gmail-subject-line-editor" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/SorinCobzaru/gmail-subject-line-editor.git
+git push -u origin main
